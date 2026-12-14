@@ -1,0 +1,134 @@
+{
+  "hardware_target": {
+    "machine": "Dell XPS 16 9640",
+    "gpu_vram_gb": "6-8 GB RTX 4050/4060/4070 Laptop GPU",
+    "system_ram_gb": 32,
+    "recommended_pagefile_gb": "48-64 GB on NVMe SSD",
+    "wangp_profile": 4,
+    "quantization": "int8",
+    "attention": "sage2 (fallback: sdpa)",
+    "teacache": "1.5x (fast draft) or off (final master)",
+    "native_resolution": "832x480 (16:9) -> upscale 2x in WanGP / FFmpeg to 1080p"
+  },
+  "keyframe_generation_in_wangp": {
+    "model": "Qwen-Image-Edit or FLUX.1-Kontext (inside WanGP Image tab, Profile 4 + INT8)",
+    "keyframes": [
+      {
+        "id": "kf01_founder_office",
+        "inputs": [
+          "assets/founder/founder_studio_front.jpg (your black-blazer headshot)",
+          "moodboard executive office reference",
+          "assets/products/scanar_hardhat_multicam.jpg"
+        ],
+        "prompt": "Photorealistic 16:9 medium studio shot of the exact founder from the portrait photo seated calmly at a dark obsidian executive desk in a luxury modern architectural office with backlit champagne-gold vertical wall strips and a warm brass desk lamp. He wears a tailored black blazer over a crisp white crew tee, relaxed confident executive posture, hands resting near real Artificial Vision hardware arranged cleanly on the desk: carbon-fiber hardhat with glossy black RoboSense Airy 360 dome LiDAR and dual stereo cameras, compact black slatted scanHUB box with top fan, matte-black hexagonal scanAR m dome clamp mounted on an iPad Air, sleek Viture AR glasses, and a charcoal UGREEN Nexode 200W power bank with amber TFT screen. New sharp white-and-gold geometric AV eye logo on the hardhat and wall accent. 50mm cinema lens, shallow depth of field, photorealistic lighting."
+      },
+      {
+        "id": "kf02_pedestal_hero",
+        "inputs": [
+          "assets/products/scanar_hardhat_multicam.jpg",
+          "assets/products/scanhub.jpg",
+          "assets/products/AV iOS.jpg"
+        ],
+        "prompt": "Photorealistic 16:9 luxury tech product reveal on matte dark obsidian pedestals rim-lit in warm champagne gold with subtle dark mist. Left pedestal: real AV scanAR carbon-fiber hardhat with glossy black RoboSense Airy 360 dome LiDAR, dual angled stereo cameras, dual RTK antennas, sleek Viture AR glasses beside it. Center foreground pedestal: real matte-black slatted AV scanHUB compute box with top fan and dual gold-SMA antennas next to charcoal UGREEN Nexode 25000mAh 200W power bank showing '100% 65W'. Right elevated pedestal: space-gray iPad Air with real matte-black hexagonal AV scanAR m Airy dome LiDAR clamped on back. Crisp white-and-gold geometric AV eye logo cleanly on hardhat and scanHUB fan. Apple/DJI commercial photography, 85mm lens."
+      },
+      {
+        "id": "kf03_travertine_unbox_table",
+        "inputs": [
+          "assets/products/AV scanAR m_packaging.jpg",
+          "assets/products/scanhub.jpg",
+          "assets/products/AV iOS.jpg"
+        ],
+        "prompt": "Photorealistic 16:9 establishing shot of a round travertine stone table in a dark obsidian and backlit champagne-gold executive office with a framed photo of a striking white postmodern house on the wall. Laid out cleanly for unboxing and setup: open clear polycarbonate waterproof AV scanAR m case with carabiner and custom foam, space-gray iPad Air and iPhone with matte-black hexagonal Airy dome clamp, carbon-fiber scanAR hardhat rig with Viture AR glasses, matte-black slatted scanHUB box with hip belt mount, and a charcoal UGREEN Nexode 25000mAh 200W power bank with glowing TFT screen and two braided black DC-to-USB-C cables plugged into its ports powering the Airy LiDAR and scanHUB. Warm architectural lighting, 35mm cinema lens."
+      },
+      {
+        "id": "kf04_postmodern_scanar_m",
+        "inputs": [
+          "assets/products/AV iOS.jpg",
+          "assets/gui/ios_frame_30.jpg"
+        ],
+        "prompt": "Photorealistic 16:9 golden-hour exterior cinema still on the sunlit slate walkway of a striking white postmodern architectural home with sharp angular pitched roof peaks, curved corrugated metal barrel wing, and circular recessed window. Over-the-shoulder 3/4 rear view of the founder in a tailored matte-black tech jacket, NO AR glasses, holding a landscape space-gray iPad Air with the real black hexagonal AV scanAR m Airy dome LiDAR clamped to the back, braided black DC-to-USB-C cable running cleanly to a charcoal UGREEN Nexode 200W power bank holstered on his hip belt. The iPad screen displays the dark obsidian AV Scan iOS interface with live RGB 3D point cloud and 2D floor plan radar. 35mm anamorphic lens, natural sunlight."
+      },
+      {
+        "id": "kf05_postmodern_scanar_ar_operator",
+        "inputs": [
+          "assets/founder/founder_studio_front.jpg",
+          "assets/products/scanar_hardhat_multicam.jpg",
+          "assets/products/scanar_backpack_multicam.jpg"
+        ],
+        "prompt": "Photorealistic 16:9 golden-hour exterior cinema shot outside the striking white postmodern architectural home. The exact founder wears the black carbon-fiber AV scanAR hardhat (or tactical backpack mast) with the glossy black RoboSense Airy 360 dome LiDAR and dual stereo cameras, sleek black Viture AR smart glasses, and the matte-black slatted AV scanHUB clipped securely to his hip belt alongside the UGREEN Nexode 200W power bank connected via neat braided DC-to-USB-C cables. Hands completely free as he walks steadily scanning the postmodern facade. 50mm cinema lens, crisp daylight realism."
+      }
+    ]
+  },
+  "wangp_video_shots": [
+    {
+      "shot_id": "S02A_founder_intro",
+      "wangp_model": "Wan 2.2 S2V (Speech-to-Video) 14B INT8",
+      "profile": 4,
+      "resolution": "832x480",
+      "steps": 25,
+      "keyframe": "keyframes/kf01_founder_office.png",
+      "audio": "exports/voiceovers/vo_02_founder_intro_a.wav",
+      "prompt": "Medium studio portrait of the founder seated at a dark obsidian executive desk speaking naturally and confidently directly to camera. Subtle expressive hand gestures, natural blinking and head cadence, steady tripod camera, razor-stable hardware on desk, 24fps cinema look."
+    },
+    {
+      "shot_id": "S02B_founder_slam",
+      "wangp_model": "Wan 2.2 S2V (Speech-to-Video) 14B INT8",
+      "profile": 4,
+      "resolution": "832x480",
+      "steps": 25,
+      "keyframe": "keyframes/kf01_founder_office.png",
+      "audio": "exports/voiceovers/vo_02_founder_intro_b.wav",
+      "prompt": "Medium studio portrait of the founder seated at the dark obsidian executive desk continuing his explanation with calm authority and natural hand emphasis, warm backlit champagne-gold ambient glow, zero hardware warping."
+    },
+    {
+      "shot_id": "S03_pedestal_reveal",
+      "wangp_model": "Wan 2.2 I2V 14B INT8 (or 5B fast)",
+      "profile": 4,
+      "resolution": "832x480",
+      "frames": 81,
+      "steps": 25,
+      "keyframe": "keyframes/kf02_pedestal_hero.png",
+      "prompt": "Slow ultra-smooth 12-degree cinematic dolly orbit left-to-right across dark matte obsidian studio pedestals rim-lit in warm champagne gold. Subtle floating atmospheric haze, crisp specular glint gliding across the glossy black hemispherical LiDAR domes, rock-solid hardware geometry, Apple keynote product commercial."
+    },
+    {
+      "shot_id": "S04A_box_to_scan_m",
+      "wangp_model": "Wan 2.2 I2V 14B INT8",
+      "profile": 4,
+      "resolution": "832x480",
+      "frames": 81,
+      "steps": 25,
+      "keyframe": "keyframes/kf03_travertine_unbox_table.png",
+      "prompt": "Smooth commercial tabletop close-up pushing slowly in as hands slide the matte-black hexagonal scanAR m Airy dome clamp securely onto the back of the space-gray iPad Air and plug the braided black DC-to-USB-C cable into the UGREEN Nexode 200W power bank, whose amber TFT screen illuminates. Clean deliberate motion, crisp studio focus."
+    },
+    {
+      "shot_id": "S05_postmodern_ipad_scan",
+      "wangp_model": "Wan 2.2 I2V 14B INT8",
+      "profile": 4,
+      "resolution": "832x480",
+      "frames": 81,
+      "steps": 25,
+      "keyframe": "keyframes/kf04_postmodern_scanar_m.png",
+      "prompt": "Smooth Steadicam tracking shot moving steadily forward behind the operator walking along the sunlit slate walkway toward the white postmodern home while holding the iPad Air with the clamped black Airy dome LiDAR scanning smoothly. No glasses, natural walking rhythm, golden-hour light. (Intercut directly with real assets/gui/ios_av_scan_recording.mov in final edit!)"
+    },
+    {
+      "shot_id": "S06_postmodern_scanar_ar",
+      "wangp_model": "Wan 2.2 I2V 14B INT8",
+      "profile": 4,
+      "resolution": "832x480",
+      "frames": 81,
+      "steps": 25,
+      "keyframe": "keyframes/kf05_postmodern_scanar_ar_operator.png",
+      "prompt": "Cinematic Steadicam tracking shot following the founder walking hands-free past the white postmodern home wearing the carbon-fiber AV scanAR hardhat rig, Viture AR glasses, and belt-mounted scanHUB + UGREEN power bank. Confident natural stride, golden-hour architecture. (Intercut with POV shot composited with assets/gui/viture_av_scan_splash_newlogo_1080p.png and real AV Scan viewport HUD!)"
+    },
+    {
+      "shot_id": "S07_founder_cta",
+      "wangp_model": "Wan 2.2 S2V (Speech-to-Video) 14B INT8",
+      "profile": 4,
+      "resolution": "832x480",
+      "steps": 25,
+      "keyframe": "keyframes/kf01_founder_office.png",
+      "audio": "exports/voiceovers/vo_07_closing_cta.wav",
+      "prompt": "Warm confident closer studio framing of the founder at the dark obsidian executive desk delivering the closing invitation with subtle smile and authentic eye contact, steady cinema tripod shot."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Large AI model weights & caches (keep local on XPS 9640, never push to git)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+*.onnx
+WanGP/
+models/
+
+# Temporary renders & OS clutter
+*.tmp
+.DS_Store
+Thumbs.db
+exports/raw_renders/
