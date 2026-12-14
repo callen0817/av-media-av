@@ -16,14 +16,13 @@ cd av-media-av
 ### 2. One-Time Windows Virtual Memory Safety Check (2 min)
 With 32 GB RAM + 6–8 GB VRAM running Wan 2.2 14B via MMGP Profile 4, set your NVMe SSD Page File to **32–64 GB** (`Settings → System → About → Advanced system settings → Performance → Virtual Memory`) and reboot.
 
-### 3. Add Your 4 Founder Photos
-Save your 4 founder reference portraits into `assets/founder/`:
-- `assets/founder/founder_studio_front.jpg` *(black-blazer studio portrait on pure black — primary face reference for Wan 2.2 S2V & office keyframes)*
-- `assets/founder/founder_3q.jpg`
-- `assets/founder/founder_front_casual.jpg`
-- `assets/founder/founder_profile.jpg`
-
-*(Your voice sample `assets/voice/Cairo_Voice_Sample.m4a`, new Chiseled Woven Aperture brand kit + 3D STLs, real product photos, real 90.5s iPad AV Scan screen recording, and rebranded 1080p Viture AR HUD splash overlay are already included in this repo.)*
+### 3. Everything Is Already Included
+All reference assets are pre-loaded inside `assets/`:
+- **Founder portraits** (`assets/founder/`): `founder_studio_front.jpg` (black-blazer studio portrait), `founder_3q.jpg`, `founder_front_casual.jpg`, `founder_profile.jpg`
+- **Founder voice** (`assets/voice/`): `Cairo_Voice_Sample.m4a`
+- **Real GUI & screen recording** (`assets/gui/`): `ios_av_scan_recording.mov` (Git LFS), `viture_gui_splash_original.jpg`, `viture_gui_live_viewport.jpg`, `viture_gui_cslam_lobby.jpg`, and rebranded 1080p `viture_av_scan_splash_newlogo_1080p.png`
+- **Style moodboards** (`assets/moodboard/`): `ref_01_travertine_unbox_table.jpg`, `ref_02_executive_office.jpg`, `ref_03_obsidian_pedestals.jpg`, `ref_04_postmodern_home_scan.jpg`
+- **Real products & new brand kit**: `assets/products/` and `assets/brand/` (SVG, all iOS AppIcons, splash PNG, B&W, watertight 3D STLs)
 
 ### 4. Run the 1-Click Installer
 ```powershell

@@ -16,8 +16,8 @@
       {
         "id": "kf01_founder_office",
         "inputs": [
-          "assets/founder/founder_studio_front.jpg (your black-blazer headshot)",
-          "moodboard executive office reference",
+          "assets/founder/founder_studio_front.jpg",
+          "assets/moodboard/ref_02_executive_office.jpg",
           "assets/products/scanar_hardhat_multicam.jpg"
         ],
         "prompt": "Photorealistic 16:9 medium studio shot of the exact founder from the portrait photo seated calmly at a dark obsidian executive desk in a luxury modern architectural office with backlit champagne-gold vertical wall strips and a warm brass desk lamp. He wears a tailored black blazer over a crisp white crew tee, relaxed confident executive posture, hands resting near real Artificial Vision hardware arranged cleanly on the desk: carbon-fiber hardhat with glossy black RoboSense Airy 360 dome LiDAR and dual stereo cameras, compact black slatted scanHUB box with top fan, matte-black hexagonal scanAR m dome clamp mounted on an iPad Air, sleek Viture AR glasses, and a charcoal UGREEN Nexode 200W power bank with amber TFT screen. New sharp white-and-gold geometric AV eye logo on the hardhat and wall accent. 50mm cinema lens, shallow depth of field, photorealistic lighting."
@@ -25,6 +25,7 @@
       {
         "id": "kf02_pedestal_hero",
         "inputs": [
+          "assets/moodboard/ref_03_obsidian_pedestals.jpg",
           "assets/products/scanar_hardhat_multicam.jpg",
           "assets/products/scanhub.jpg",
           "assets/products/AV iOS.jpg"
@@ -34,6 +35,7 @@
       {
         "id": "kf03_travertine_unbox_table",
         "inputs": [
+          "assets/moodboard/ref_01_travertine_unbox_table.jpg",
           "assets/products/AV scanAR m_packaging.jpg",
           "assets/products/scanhub.jpg",
           "assets/products/AV iOS.jpg"
@@ -43,6 +45,7 @@
       {
         "id": "kf04_postmodern_scanar_m",
         "inputs": [
+          "assets/moodboard/ref_04_postmodern_home_scan.jpg",
           "assets/products/AV iOS.jpg",
           "assets/gui/ios_frame_30.jpg"
         ],

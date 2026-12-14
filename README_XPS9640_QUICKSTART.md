@@ -14,15 +14,13 @@ Before running Wan 2.2 14B / S2V on 32 GB RAM + 6–8 GB VRAM, increase Windows 
 
 ---
 
-## Step 1 · Sync & Drop Your 4 Founder Photos
-Because `AV_iOS\av_media_studio\` is inside OneDrive (or copy the whole `av_media_studio\` folder over to your XPS 9640):
-Save your 4 photos into `av_media_studio\assets\founder\`:
-- `founder_studio_front.jpg` ← **Your studio black-blazer headshot on pure black** (primary reference for S2V & office keyframes!)
-- `founder_3q.jpg` ← MALI museum 3/4 portrait
-- `founder_front_casual.jpg` ← Cap front portrait
-- `founder_profile.jpg` ← Side profile portrait
-
-*(Your voice sample `Cairo_Voice_Sample.m4a`, new Chiseled Woven Aperture logo, real product photos, real 90.5s iPad AV Scan recording, and rebranded 1080p Viture splash HUD are already staged inside `av_media_studio\assets\`!)*
+## Step 1 · Clone on Your Dell XPS 16 9640
+Everything—your 4 founder portraits (`assets\founder\`), voice sample (`assets\voice\Cairo_Voice_Sample.m4a`), new Chiseled Woven Aperture brand kit + 3D STLs (`assets\brand\`), real product photos (`assets\products\`), 4 visual style moodboards (`assets\moodboard\`), desktop/Viture GUI screenshots, real 90.5s iPad AV Scan recording, and rebranded 1080p Viture splash HUD (`assets\gui\`)—is already committed in this repository:
+```powershell
+git lfs install
+git clone https://github.com/callen0817/av-media-av.git
+cd av-media-av
+```
 
 ---
 
